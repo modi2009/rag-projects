@@ -1,0 +1,256 @@
+/* ==========================
+   Global Reset & Base
+========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: 'Inter', sans-serif;
+  background: #0f0f12;
+  color: #eaeaea;
+  line-height: 1.5;
+}
+
+/* ==========================
+   Global Header & Hero
+========================== */
+.site-header {
+  background: #1a1a1d;
+  border-bottom: 1px solid #2c2c2c;
+  padding: 0;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 2rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.logo {
+  height: 28px;
+  width: auto;
+}
+
+.brand-name {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #eaeaea;
+}
+
+.nav-links a {
+  margin-left: 1.5rem;
+  font-size: 1rem;
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.nav-links a:hover {
+  color: #4e8cf7;
+}
+
+/* Hero block inside header */
+.hero {
+  text-align: center;
+  padding: 1.2rem 1rem 1.5rem;
+  color: #fff;
+}
+
+.hero h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.hero p {
+  font-size: 1rem;
+  color: #bbb;
+}
+
+/* ==========================
+   Chatbot
+========================== */
+.chat-wrapper {
+  background: #18181b;
+  width: 95%;
+  max-width: 900px;
+  margin: 2rem auto;
+  border-radius: 12px;
+  border: 1px solid #2c2c2c;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+  display: flex;
+  flex-direction: column;
+  height: 65vh;
+  min-height: 450px;
+}
+
+.chat-header {
+  padding: 0.75rem 1rem;
+  background: #141416;
+  border-bottom: 1px solid #2c2c2c;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+#chat-box {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+}
+
+.message {
+  margin-bottom: 0.8rem;
+  display: flex;
+}
+
+/* Generic bubble look */
+.bubble {
+  padding: 0.7rem 1rem;
+  border-radius: 16px;
+  max-width: 80%;
+  word-wrap: break-word;
+  font-size: 0.95rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+/* User messages */
+.user {
+  display: flex;
+  justify-content: flex-end;
+}
+.user .bubble {
+  background: linear-gradient(135deg, #4e8cf7, #376fd3);
+  color: #fff;
+  border-radius: 16px 0 16px 16px;
+}
+
+/* Bot messages */
+.bot {
+  display: flex;
+  justify-content: flex-start;
+}
+.bot .bubble {
+  background: #2b2b30;
+  color: #eee;
+  border-radius: 0 16px 16px 16px;
+}
+
+
+.input-area {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.8rem;
+  background: #141416;
+  border-top: 1px solid #2c2c2c;
+}
+
+#user-input {
+  flex: 1;
+  padding: 0.6rem;
+  font-size: 0.95rem;
+  background: #1e1e22;
+  color: #fff;
+  border: 1px solid #333;
+  border-radius: 8px;
+}
+
+#send-btn {
+  padding: 0.6rem 1.2rem;
+  background: #4e8cf7;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+#send-btn:hover {
+  background: #3b6fd3;
+}
+
+/* ==========================
+   Portfolio Section
+========================== */
+.portfolio {
+  width: 95%;
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #18181b;
+  border-radius: 12px;
+  border: 1px solid #2c2c2c;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+}
+
+.portfolio h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #eaeaea;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.2rem;
+}
+
+.card {
+  background: #232326;
+  padding: 1.2rem;
+  border-radius: 10px;
+  border: 1px solid #2f2f33;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #4e8cf7;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #ccc;
+}
+
+/* ==========================
+   Footer
+========================== */
+.site-footer {
+  text-align: center;
+  padding: 1rem;
+  background: #1a1a1d;
+  border-top: 1px solid #2c2c2c;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+.footer-links {
+  margin-top: 0.4rem;
+}
+
+.footer-links a {
+  margin: 0 0.5rem;
+  color: #888;
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+.footer-links a:hover {
+  color: #4e8cf7;
+}
