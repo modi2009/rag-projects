@@ -1,0 +1,15 @@
+# Core dependencies required to run the FastAPI app and serve the frontend
+fastapi>=0.95
+uvicorn[standard]>=0.22
+python-multipart>=0.0.6
+aiofiles>=23.1
+Pillow>=9.0
+
+# Optional / ML (heavy) dependencies used by retriever/reader components.
+# Install these only if you plan to run local models or embeddings.
+# Example: pip install torch transformers sentence-transformers faiss-cpu
+torch
+transformers
+sentence-transformers
+faiss-cpu
+openai
